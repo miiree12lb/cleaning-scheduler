@@ -2,6 +2,9 @@
     "name": "cleaning-scheduler",
     "main": "server/index.ts",
     "compatibility_date": "2026-11-05",
+    "routes": [
+        { "pattern": "chores.miiree12lb.site", "custom_domain": true }
+    ],
     "assets": {
         "directory": "./web/dist",
         "not_found_handling": "single-page-application",
